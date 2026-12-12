@@ -1,0 +1,12 @@
+/datasets/
+cache/
+outputs/
+logs/
+*.h5
+*.pt
+*.onnx
+.deepface/
+__pycache__/
+.venv/
+models/
+config/settings.json
